@@ -1,0 +1,14 @@
+C:\Users\RicardoFeitosa\Documents\Classe01\bin\Debug\net10.0\Classe01.exe
+C:\Users\RicardoFeitosa\Documents\Classe01\bin\Debug\net10.0\Classe01.deps.json
+C:\Users\RicardoFeitosa\Documents\Classe01\bin\Debug\net10.0\Classe01.runtimeconfig.json
+C:\Users\RicardoFeitosa\Documents\Classe01\bin\Debug\net10.0\Classe01.dll
+C:\Users\RicardoFeitosa\Documents\Classe01\bin\Debug\net10.0\Classe01.pdb
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\Classe01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\Classe01.AssemblyInfoInputs.cache
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\Classe01.AssemblyInfo.cs
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\Classe01.csproj.CoreCompileInputs.cache
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\Classe01.dll
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\refint\Classe01.dll
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\Classe01.pdb
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\Classe01.genruntimeconfig.cache
+C:\Users\RicardoFeitosa\Documents\Classe01\obj\Debug\net10.0\ref\Classe01.dll
